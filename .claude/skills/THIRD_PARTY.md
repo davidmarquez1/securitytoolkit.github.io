@@ -1,0 +1,13 @@
+# Third-party Claude Code skills
+
+Vendored copies (Dec 2026), reviewed before adding. Each keeps its upstream license.
+
+| Skills | Source | License |
+|---|---|---|
+| ponytail, ponytail-* | https://github.com/DietrichGebert/ponytail | MIT |
+| egm-* | https://github.com/google/elephant-goldfish-model | Apache-2.0 |
+| unslop | https://github.com/cursor/plugins (pstack/skills/unslop) | MIT |
+| agent-reach (English SKILL) | https://github.com/Panniantong/Agent-Reach | MIT; needs `pip install agent-reach` |
+| claude-automation-recommender | https://github.com/anthropics/claude-plugins-official (plugins/claude-code-setup) | Apache-2.0 |
+
+To update: re-clone the source and copy the skill directory over.

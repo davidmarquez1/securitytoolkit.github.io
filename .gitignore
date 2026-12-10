@@ -32,7 +32,8 @@ index_*_backup.jsonl
 Thumbs.db
 desktop.ini
 .vscode/
-.claude/
+.claude/*
+!.claude/skills/
 .idea/
 *.swp
 *~
