@@ -9,5 +9,6 @@ Vendored copies (Dec 2026), reviewed before adding. Each keeps its upstream lice
 | unslop | https://github.com/cursor/plugins (pstack/skills/unslop) | MIT |
 | agent-reach (English SKILL) | https://github.com/Panniantong/Agent-Reach | MIT; needs `pip install agent-reach` |
 | claude-automation-recommender | https://github.com/anthropics/claude-plugins-official (plugins/claude-code-setup) | Apache-2.0 |
+| find-skills | https://github.com/vercel-labs/skills (skills/find-skills) | MIT |
 
 To update: re-clone the source and copy the skill directory over.
