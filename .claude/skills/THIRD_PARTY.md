@@ -12,3 +12,6 @@ Vendored copies (Dec 2026), reviewed before adding. Each keeps its upstream lice
 | find-skills | https://github.com/vercel-labs/skills (skills/find-skills) | MIT |
 
 To update: re-clone the source and copy the skill directory over.
+
+USER_MEMORY.md is a copy of the global memory (~/.claude/CLAUDE.md) the cloud setup script writes.
+On your own computer, copy it to ~/.claude/CLAUDE.md.
